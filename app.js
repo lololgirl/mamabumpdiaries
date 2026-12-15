@@ -105,6 +105,15 @@
         return cat ? p.cat === cat : true;
       });
       if (limit > 0) list = list.slice(0, limit);
+      var countTargets = document.querySelectorAll("[data-rendered-count-for]");
+      Array.prototype.forEach.call(countTargets, function (el) {
+        if (el.getAttribute("data-rendered-count-for") !== slot.id) return;
+        var count = list.length;
+        var key = count === 0 ? "data-count-zero" : (count === 1 ? "data-count-singular" : "data-count-plural");
+        var phrase = el.getAttribute(key);
+        if (!phrase) return;
+        el.textContent = phrase.replace(/\{count\}/g, String(count));
+      });
       if (!list.length) {
         slot.innerHTML = '<li class="pick"><div class="pick-body"><p class="pick-why">' +
           "Nothing here yet. Check back soon." + "</p></div></li>";

@@ -180,7 +180,7 @@ def picks_section(cat, heading, note, limit="0"):
     return """<section class="section"><div class="wrap">
 <div class="section-head"><h2>%s</h2></div>
 %s
-<ul class="picks" data-products%s%s%s hidden></ul>
+<ul class="picks" id="product-list" data-products%s%s%s hidden></ul>
 <noscript><p class="section-note">The product list needs JavaScript. You can also find these on the Mama Bump Diaries page on Facebook.</p></noscript>
 </div></section>""" % (heading, DISCLOSURE, catattr, top, lim)
 
@@ -389,8 +389,8 @@ stage_page(
     "What is worth buying in the last weeks of pregnancy: sleep support, belly care, and the hospital bag you pack at 36 weeks.",
     "Stage one &middot; 28 to 40 weeks",
     "The third trimester, and the bag you pack at the end of it.",
-    "Your body has opinions about sleep now, and the list of things that genuinely help is shorter than the internet says. Two items earn a place here, and the notes below matter more than either.",
-    "pregnancy", "The two that help",
+    "Your body has opinions about sleep now, and the list of things that genuinely help is shorter than the internet says. <span data-rendered-count-for='product-list' data-count-singular='One product earns a place here.' data-count-plural='{count} products earn a place here.' data-count-zero='No products earn a place here yet.'>A short list earns a place here.</span> The notes below matter more than a long list.",
+    "pregnancy", "What may help",
     """
 <h2>What to know in the last stretch</h2>
 <h3>Side sleeping is the project</h3>
@@ -463,7 +463,7 @@ stage_page(
     "What to have at home for postpartum recovery: the hospital sends you home with days of supplies, not two weeks. Plus the symptoms to call about.",
     "Stage three &middot; the first two weeks",
     "The first two weeks are their own thing.",
-    "You go home with a stack of pads, a plastic bottle and instructions to rest. Here is the part that gets skipped, and the two things worth buying before you go in.",
+    "After the birth, you go home with supplies and instructions to rest. <span data-rendered-count-for='product-list' data-count-singular='One product is worth having before you go in.' data-count-plural='{count} products are worth having before you go in.' data-count-zero='No products are listed for this stage yet.'>A short list is worth having before you go in.</span>",
     "recovery", "The recovery picks",
     """
 <h2>What to know when you get home</h2>
@@ -513,12 +513,12 @@ ld = jsonld({"@context": "https://schema.org", "@type": "CollectionPage", "name"
              "isPartOf": {"@type": "WebSite", "name": "Mama Bump Diaries", "url": page_url("")}},
             crumb_ld("top-picks.html", "Top picks"))
 tp = head("Top Picks: The Short List | Mama Bump Diaries",
-          "The six things we would put in front of a friend first, from the whole Mama Bump Diaries list, in the order we would buy them.",
+          "The short list of products we would put in front of a friend first, from the whole Mama Bump Diaries list.",
           "top-picks.html", ld)
 tp += crumbs("top-picks.html", "Top picks")
 tp += hero("The short list", "Top picks, in one place.",
-           "If you only read one page, read this one. Six items that solve something that comes up in the first three months, in the order we would buy them.")
-tp += picks_section("top", "The six", "")
+           "If you only read one page, start here. <span data-rendered-count-for='product-list' data-count-singular='One top pick is listed below.' data-count-plural='{count} top picks are listed below.' data-count-zero='No products are marked as top picks yet.'>A short list is below.</span> The products are in the order we would buy them.")
+tp += picks_section("top", "Top picks", "")
 tp += prose("""
 <h2 style="font-size:1.42rem;margin:0 0 14px">How to read this list</h2>
 <p>These are not the most popular items on Amazon, they are the ones we would hand to a friend with a due date. Each stage page has the longer reasoning and the things we would leave on the shelf, which is often the more useful half.</p>
@@ -775,10 +775,10 @@ stage_page(
 stage_page(
     "bath.html",
     "Baby Bath and Skin Care for Newborns | Mama Bump Diaries",
-    "How often to bathe a newborn, what to use on their skin, and the three items that are actually worth the shelf space.",
+    "How often to bathe a newborn, what to use on their skin, and a short list of products worth the shelf space.",
     "Stage three &middot; bath and skin",
     "Bath time, minus the production.",
-    "A newborn does not get dirty. Two or three baths a week, one wash that does hair and body, and an ointment for the diaper line covers almost all of it.",
+    "Newborn bath and skin care can stay simple. <span data-rendered-count-for='product-list' data-count-singular='One product is worth the shelf space.' data-count-plural='{count} products are worth the shelf space.' data-count-zero='No products are listed for this stage yet.'>A short list is worth the shelf space.</span>",
     "bath", "The bath shelf",
     """
 <h2>What to know in the first months</h2>
@@ -809,7 +809,7 @@ stage_page(
 <h3>Eight to twelve inches, black and white</h3>
 <p>That is the range a newborn focuses at, and high-contrast patterns hold attention longer than pastel colors until about two months. Cards you hold up at feeding distance do more than a shelf of toys with lights.</p>
 <h3>A play gym starts paying at six to eight weeks</h3>
-<p>Before that the baby is on their back looking at you, which is the actual entertainment. Once batting starts, an overhead gym with a wooden frame and no batteries gets used daily for months, and it is the one item in this category people keep.</p>
+<p>Before that the baby is on their back looking at you, which is the actual entertainment. Once batting starts, an overhead gym with a wooden frame and no batteries gives them a simple place to reach for toys.</p>
 <h3>Tummy time is the real workout</h3>
 <p>A few minutes at a time, several times a day, from the first weeks, always awake and supervised. Short sessions count. A mirror or a high-contrast card on the floor in front of them is enough to make it last longer.</p>
 <h3>Batteries are not the point</h3>
