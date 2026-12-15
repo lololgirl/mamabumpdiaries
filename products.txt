@@ -1,0 +1,38 @@
+# Mama Bump Diaries - the product list
+#
+# This is the only file you edit to add, remove or reorder products.
+# One product per line. Blank lines and lines starting with # are ignored.
+# The order of the lines is the order on the page.
+#
+# Columns, separated by the | character:
+#   1. category   one of: pregnancy  sleep  feeding  recovery  onthego
+#   2. ASIN       the Amazon product ID (10 characters, from the product URL)
+#   3. name       the product name as it appears on Amazon
+#   4. why        one or two sentences on why it is on the list
+#   5. icon       one of: pillow body jar speaker swaddle pump bottle cream peri underwear backpack caddy
+#   6. flags      optional, comma separated:
+#                   top                  feature it on the home page and the Top picks page
+#                   image:https://...    show the Amazon product photo instead of the drawing
+#
+# The product photos below are hotlinked from Amazon's own image server, never copied
+# into this folder. Amazon's rules for them: do not crop, filter or edit the picture,
+# and the picture has to link to its product page (it does, automatically).
+# You can get a fresh address for any photo from SiteStripe (Amazon Associates Central,
+# the "Add an Image" or "Text + Image" tab) and paste it after image:
+#
+# To remove a product: delete its line, or put a # at the start of the line.
+# To reorder: move the line up or down.
+# To add: copy an existing line, change the fields, keep the | separators.
+#
+pregnancy | B09WCS9BGF | Boppy Total Body Pregnancy Pillow | One piece, head to toe, so you are not rebuilding a pillow fort at 3 a.m. The organic cotton cover comes off for washing, which matters more than it sounds in the last month. | pillow | top,image:https://images-na.ssl-images-amazon.com/images/P/B09WCS9BGF.01._SCLZZZZZZZ_SX300_.jpg
+pregnancy | B00DM14TYC | Burt's Bees Mama Belly Butter | Rich shea and vitamin E for the itchy, stretching weeks. No cream prevents stretch marks, and this one does not pretend to; it makes the tightness and the itch easier to live with. | jar | image:https://images-na.ssl-images-amazon.com/images/P/B00DM14TYC.01._SCLZZZZZZZ_SX300_.jpg
+sleep | B08QVG9759 | Hatch Rest 2nd Gen | White noise, a soft night light and a time-to-rise clock in one thing that stays on the nightstand for years. You set it from your phone, so you are not fumbling in the dark at 2 a.m. | speaker | top,image:https://m.media-amazon.com/images/I/31KJLbgZk2L._SY300_SX300_QL70_FMwebp_.jpg
+sleep | B001PBNJ1U | HALO SleepSack Swaddle | Swaddle and wearable blanket in one, with arms in, hands to face, or arms out for the week your baby starts rolling. The double zipper means a diaper change without undoing the whole wrap. | swaddle | image:https://images-na.ssl-images-amazon.com/images/P/B001PBNJ1U.01._SCLZZZZZZZ_SX300_.jpg
+feeding | B09J1SBZFG | Boppy Original Support Nursing Pillow | The C shape that brings the baby up to the height your arms want. Firm enough to stay put, and the cover unzips for the inevitable. | pillow | top,image:https://images-na.ssl-images-amazon.com/images/P/B09J1SBZFG.01._SCLZZZZZZZ_SX300_.jpg
+feeding | B07G43F123 | Haakaa Manual Silicone Breast Pump, Gen.2 | Sits on the other side while you feed and catches the letdown you would otherwise lose into a nursing pad. The suction base keeps it upright when you set it down one-handed. | pump | top,image:https://m.media-amazon.com/images/I/41h1MRtLbkL._SY300_SX300_QL70_FMwebp_.jpg
+feeding | B0964FYT92 | Philips Avent Natural Baby Bottles, 9 oz, 2-pack | A wide, breast-shaped nipple and an anti-colic valve, which is why it is the usual first stop for a baby going between breast and bottle. Two bottles is the right number to start with, not eight. | bottle | image:https://images-na.ssl-images-amazon.com/images/P/B0964FYT92.01._SCLZZZZZZZ_SX300_.jpg
+feeding | B000JVCBBG | Earth Mama Organic Nipple Butter | Lanolin-free, and you do not have to wipe it off before the next feed, which at 4 a.m. is the whole point. It doubles as lip and cuticle balm, so the tube does not go to waste. | cream | image:https://images-na.ssl-images-amazon.com/images/P/B000JVCBBG.01._SCLZZZZZZZ_SX300_.jpg
+recovery | B0CZSD8YZV | Frida Mom 11pc Postpartum Essentials Kit | Ice pads, witch hazel liners, healing foam and the upside-down peri bottle in one box, so nobody is sent to a pharmacy at midnight. Buy it before your due date, not after. | peri | top,image:https://images-na.ssl-images-amazon.com/images/P/B0CZSD8YZV.01._SCLZZZZZZZ_SX300_.jpg
+recovery | B0D14YQ1DZ | Frida Mom Postpartum Underwear, High Waist | Sits above a c-section incision and holds a pad where it needs to be. Disposable, so the first week's laundry problem stays small. | underwear | image:https://images-na.ssl-images-amazon.com/images/P/B0D14YQ1DZ.01._SCLZZZZZZZ_SX300_.jpg
+onthego | B077MBHDWP | Skip Hop Greenwich Diaper Backpack | Vegan leather that does not announce itself as a diaper bag, with a changing pad and stroller straps inside. It opens wide, so you can see everything without unpacking it. | backpack | top,image:https://images-na.ssl-images-amazon.com/images/P/B077MBHDWP.01._SCLZZZZZZZ_SX300_.jpg
+onthego | B075XQ2XZ2 | Munchkin Portable Diaper Caddy | Carries diapers, wipes and cream to whichever room you are in, with a wipeable pad inside. It is the thing that ends the walk back upstairs in the middle of a change. | caddy | image:https://images-na.ssl-images-amazon.com/images/P/B075XQ2XZ2.01._SCLZZZZZZZ_SX300_.jpg
