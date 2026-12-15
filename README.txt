@@ -17,6 +17,7 @@ The one file you edit
   flags    : optional, comma separated
                top                  feature it on the home page and the Top picks page
                image:https://...    show the Amazon product photo instead of the drawing
+               alt:What it shows    the image alt text (defaults to the product name)
 
   Order of the lines = order on the page.
   Delete a line to remove a product. Put a # at the start of a line to hide it.
@@ -54,6 +55,15 @@ Compliance built in
   - product photos hotlinked from Amazon, unaltered, each linked to its product page
   - rel="nofollow sponsored noopener" on every Amazon link
   - no cookies, no analytics, no tracking
+
+Search work built in
+  - one h1 per page, descriptive titles and meta descriptions on every page
+  - canonical tag, og:url, breadcrumbs visible and in JSON-LD
+  - JSON-LD: WebSite, Organization, CollectionPage, AboutPage, WebPage, BreadcrumbList, FAQPage
+  - a real FAQ block on every stage page, written as questions people search
+  - every page linked from the header, the footer and the Keep reading block
+  - sitemap.xml and robots.txt point at the deployed address (SITE_URL at build time)
+  - 404 is noindex; product photos carry descriptive alt text
 
 Files
   index.html  pregnancy.html  recovery.html  feeding.html  sleep.html  onthego.html
